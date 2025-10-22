@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>javascript Chapters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1> Chapters</h1>
+
+    <!-- Select chapter -->
+    <select id="chapterSelect">
+      <option value="">--Select Chapter--</option>
+      <option value="chapter1">chapterSelect</option>
+      <option value="chapter2">Chapter 2 - Loops</option>
+      <option value="assignment">Assignment - User Account</option>
+    </select>
+
+    <!-- Button to call function -->
+    <button onclick="openChapter()">OK</button>
+
+    <div id="chapterContent" class="content-box">
+      <p>Select a chapter and click OK to see it here.</p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
